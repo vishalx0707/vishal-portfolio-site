@@ -1,10 +1,10 @@
-import {toggleTheme} from '/studio/ink.js?v=388';
+import { attachTheme } from '/studio/ink.js?v=396';
 // The portfolio must still initialize if the drawing module is unavailable.
 if(document.getElementById('guestbook'))import('/studio/guestbook.js?v=395').catch(()=>{});
 import { buildDesignTile, featuredDesigns, extraDesigns, projects, icon } from "/work.js?v=375";
 import {motionRows} from "/studio/motion.js?v=385";
 import {projectCard} from "/studio/projects.js?v=383";
-import { addLiveDesigns, liveDesigns } from "/interactive/catalog.js?v=387";
+import { addLiveDesigns, liveDesigns } from "/interactive/catalog.js?v=396";
 import { attachPrompt } from "/interactive/prompts.js?v=386";
 
 const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
@@ -13,7 +13,7 @@ if (shortcut && !/Mac|iPhone|iPad/.test(navigator.platform)) shortcut.textConten
 const profileAge = document.querySelector(".profile-age");
 if (profileAge) {
   const ageValue = profileAge.querySelector("span");
-  const birthTime = new Date(2006, 8, 17).getTime();
+  const birthTime = new Date(2006, 0, 1).getTime();
   const millisecondsPerYear = 365.2425 * 24 * 60 * 60 * 1000;
   let ageTimer;
 
@@ -284,20 +284,9 @@ if (projectGrid) {
 
 
 const themeToggle = document.querySelector(".theme-toggle");
-function setTheme(dark) {
-  root.dataset.theme = dark ? "dark" : "light";
-  root.classList.toggle("dark", dark);
-  themeToggle.setAttribute("aria-pressed", dark);
-  themeToggle.setAttribute("aria-label", dark ? "Light theme" : "Dark theme");
+attachTheme(themeToggle, dark => {
   themeToggle.querySelector("use").setAttribute("href", dark ? "#sun-icon" : "#moon-icon");
-}
-setTheme(root.dataset.theme === "dark");
-window.addEventListener("storage", event => {
-  if (event.key === "portfolio-theme" || event.key === null) {
-    setTheme(event.newValue === "dark");
-  }
 });
-themeToggle.addEventListener("click", () => toggleTheme(themeToggle, setTheme));
 
 const searchDialog = document.querySelector(".search-dialog");
 const searchInput = searchDialog.querySelector("input");

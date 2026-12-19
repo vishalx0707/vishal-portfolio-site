@@ -1,4 +1,4 @@
-import {toggleTheme} from '/studio/ink.js?v=388';
+import {attachTheme} from '/studio/ink.js?v=396';
 import {background,stroke,palette} from './ink.js?v=393';
 import {icon,instrument} from './tools.js';
 
@@ -108,12 +108,10 @@ button('expand').onclick=()=>{
   button('expand').setAttribute('aria-pressed',on);
   window.scrollTo({top:0,behavior:'instant'});
 };
-function theme(value){
-  root.dataset.theme=value;
-  $('.theme').innerHTML=icon(value==='dark'?'light':'dark');
-}
-$('.theme').onclick=()=>toggleTheme($('.theme'),dark=>theme(dark?'dark':'light'));
-window.addEventListener('storage',e=>{if(e.key==='portfolio-theme')theme(e.newValue||'light')});
+const themeButton=$('.theme');
+attachTheme(themeButton, dark => {
+  themeButton.innerHTML=icon(dark?'light':'dark');
+});
 document.addEventListener('keydown',e=>{
   if(e.key==='Escape'){
     if(!dock.hidden&&$('.pens').hidden)backToTools();
@@ -255,4 +253,4 @@ post.onsubmit=async e=>{
     busy=false;update();
   }
 };
-changePaper(paper);showTools(true);settings();theme(root.dataset.theme);commit();
+changePaper(paper);showTools(true);settings();commit();

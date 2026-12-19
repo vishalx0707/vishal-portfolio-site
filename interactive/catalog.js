@@ -4,6 +4,7 @@ export const liveDesigns = [
   ["Collection", "collection"],
   ["Slide to Confirm", "slide-to-confirm"],
   ["Select", "select"],
+  ["Symbiote", "symbiote"],
   ["Tabs", "tabs"],
   ["Connections", "interactions"],
   ["Status", "states"],

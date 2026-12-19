@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <style>@view-transition{navigation:auto}</style>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Projects by Alex Morgan.">
+  <title>Projects · Alex Morgan</title>
+  <meta property="og:title" content="Projects · Alex Morgan">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="/assets/butterfly-share.png?v=2">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Alex Morgan's butterfly logo on black">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="/assets/butterfly-share.png?v=2">
+  <meta name="twitter:image:alt" content="Alex Morgan's butterfly logo on black">
+  <link rel="icon" href="/assets/butterfly.svg" type="image/svg+xml">
+  <script>
+    try {
+      if (localStorage.getItem("portfolio-theme") === "dark") {
+        document.documentElement.dataset.theme = "dark";
+      }
+    } catch {
+      // Keep the light default when browser storage is blocked.
+    }
+    // No colour transitions while the page loads, so a new page appears in its theme at once.
+    document.documentElement.classList.add("theme-instant");
+    addEventListener("load", () => requestAnimationFrame(() => document.documentElement.classList.remove("theme-instant")));
+  </script>
+  <link rel="preload" href="/assets/fonts/pixelify-sans-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/geist-mono-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=388">
+  <link rel="stylesheet" href="/studio/studio.css?v=379">
+  <link rel="stylesheet" href="/studio/spacing.css?v=385">
+  <script type="module" src="/main.js?v=394"></script>
+  <script src="/cover.js?v=388" defer></script>
+</head>
+<body id="top" data-collection="projects">
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <!--
+      UI icons from Lucide. Brand icons from Simple Icons 13.21.0 (CC0).
+
+      ISC License
+
+      Copyright (c) 2026 Lucide Icons and Contributors
+
+      Permission to use, copy, modify, and/or distribute this software for any
+      purpose with or without fee is hereby granted, provided that the above
+      copyright notice and this permission notice appear in all copies.
+
+      THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+      WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+      MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+      ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+      WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+      ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+      OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+      Feather-derived icons (arrow-up-right, moon, search)
+
+      The MIT License (MIT) (for the icons listed above)
+
+      Copyright (c) 2013-present Cole Bemis
+
+      Permission is hereby granted, free of charge, to any person obtaining a copy
+      of this software and associated documentation files (the "Software"), to deal
+      in the Software without restriction, including without limitation the rights
+      to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+      copies of the Software, and to permit persons to whom the Software is
+      furnished to do so, subject to the following conditions:
+
+      The above copyright notice and this permission notice shall be included in all
+      copies or substantial portions of the Software.
+
+      THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+      IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+      FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+      AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+      LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+      OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+      SOFTWARE.
+    -->
+    <symbol id="search-icon" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></symbol>
+    <symbol id="moon-icon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></symbol>
+    <symbol id="sun-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></symbol>
+    <symbol id="arrow-up-right-icon" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol>
+  </svg>
+  <div class="side-glass" aria-hidden="true"></div>
+  <div class="page-frame">
+    <header class="nav">
+      <a class="brand" href="/"><span class="butterfly" aria-hidden="true"></span>alex</a>
+      <nav class="nav-end" aria-label="Main">
+        <div class="nav-links" id="nav-links">
+          <a href="/#about">About</a><a href="/#projects">Projects</a><a href="/#design">Design</a><a href="/#ui">UI</a><a href="/#education">Education</a>
+        </div>
+        <button class="search-trigger" type="button" aria-label="Search"><svg class="icon"><use href="#search-icon"/></svg><span>Search</span><kbd>⌘K</kbd></button>
+        <span class="nav-divider" aria-hidden="true"></span>
+        <span class="theme-pill"><button class="icon-button theme-toggle" type="button" aria-label="Dark theme" aria-pressed="false"><svg class="icon"><use href="#moon-icon"/></svg></button></span>
+        <button class="icon-button menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg>
+        </button>
+      </nav>
+    </header>
+    <main>
+      <div class="cover shader-surface arrival" aria-hidden="true">
+        <picture>
+          <source media="(max-width: 899px)" srcset="/assets/cover-fold-phone-v2.webp">
+          <img src="/assets/cover-fold-desk-v2.webp" width="1440" height="480" alt="" fetchpriority="high">
+        </picture>
+        <canvas></canvas>
+      </div>
+      <section class="projects">
+        <div class="section-heading collection-heading inset" data-reveal>
+          <a class="collection-back" href="/">← Back</a>
+          <h1>Projects</h1>
+        </div>
+        <div class="project-grid" data-grid></div>
+        <div class="collection-back-row inset"><a class="collection-back" href="/">← Back</a></div>
+      </section>
+    </main>
+    <div id="guestbook" class="inset"></div>
+    <footer class="footer-band">
+      <div class="footer-art shader-surface" data-reveal aria-hidden="true">
+        <picture>
+          <source media="(max-width: 899px)" srcset="/assets/cover-fold-phone-v2.webp">
+          <img src="/assets/cover-fold-desk-v2.webp" width="1440" height="480" alt="" loading="lazy" decoding="async">
+        </picture>
+        <canvas data-phase="4.7"></canvas>
+      </div>
+      <div class="footer-meta"><p>© 2026 Alex Morgan</p><a href="#top">Back to top <span aria-hidden="true">↑</span></a></div>
+    </footer>
+  </div>
+  <dialog class="search-dialog" aria-labelledby="search-label">
+    <form method="dialog" class="dialog-heading"><h2 id="search-label">Search</h2><button type="submit" aria-label="Close">×</button></form>
+    <input type="search" aria-label="Search the portfolio" placeholder="Search the portfolio" autocomplete="off">
+    <div class="search-results"></div>
+  </dialog>
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+
+
+
+</body>
+</html>
+

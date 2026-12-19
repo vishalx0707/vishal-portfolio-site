@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+  <style>@view-transition{navigation:auto}</style>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drawboard · Alex Morgan</title>
+<link rel="icon" href="/assets/butterfly.svg">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('portfolio-theme')||'light'}catch{}</script>
+<link rel="stylesheet" href="/styles.css?v=388">
+<link rel="stylesheet" href="/drawboard/gallery.css">
+<link rel="stylesheet" href="/drawboard/board.css?v=393">
+<script type="module" src="/drawboard/app.js?v=395"></script>
+</head>
+<body><header class="board-head">
+ <a href="/#guestbook" class="board-brand"><span class="butterfly" aria-hidden="true"></span>alex <span>/</span> <em>drawboard</em></a>
+ <a class="chip" href="/drawboard/gallery/"><svg class="icon" viewBox="0 0 24 24"><rect x="6" y="3" width="15" height="15" rx="2"/><path d="M3 6v13q0 2 2 2h13M6 14l5-5 3 3 2-2 5 4"/><circle cx="16" cy="7" r="1"/></svg>Gallery</a>
+ <button type="button" class="chip theme" aria-label="Toggle theme"></button>
+ <a class="chip exit" href="/#guestbook" aria-label="Exit">×</a>
+</header>
+<main class="board">
+ <div class="desk">
+  <div class="surface" role="group" aria-label="Drawing surface">
+   <button data-paper="0">Paper</button><button data-paper="1">White</button><button data-paper="2">Cream</button>
+   <span></span><button data-icon="tools" aria-label="Drawing tools"></button>
+   <button data-icon="download" aria-label="Download PNG" disabled></button>
+   <button data-icon="expand" aria-label="Fullscreen"></button>
+  </div>
+  <div class="sheet">
+   <canvas class="paper" width="1600" height="1000" aria-hidden="true"></canvas>
+   <canvas id="pad" width="1600" height="1000" aria-label="Draw with a mouse, pen or finger"></canvas>
+   <div class="dock" role="group" aria-label="Drawing tools">
+    <div class="pens">
+     <button data-icon="undo" aria-label="Undo" disabled></button>
+     <button data-icon="redo" aria-label="Redo" disabled></button>
+     <button data-icon="clear" aria-label="Clear" disabled></button>
+     <i></i>
+     <button data-pen="0" aria-label="Pen"></button><button data-pen="1" aria-label="Marker"></button>
+     <button data-pen="2" aria-label="Highlighter"></button><button data-pen="3" aria-label="Eraser"></button>
+     <i></i>
+     <button class="size" aria-label="Size"><b></b></button>
+     <button class="color" aria-label="Ink color"><b></b></button>
+    </div>
+    <div class="widths" hidden><button data-icon="back" aria-label="Back to tools"></button><i></i>
+     <label>Size <output>6</output><input type="range" min="1" max="100" value="6" aria-label="Brush size"></label>
+    </div>
+    <div class="inks" hidden><button data-icon="back" aria-label="Back to tools"></button><i></i><div class="swatches"></div></div>
+   </div>
+  </div>
+  <p class="notice" role="status"></p>
+ </div>
+ <form class="publish">
+   <input hidden name="artist" placeholder="Your name (optional)" maxlength="28" autocomplete="off" aria-label="Your name (optional)">
+   <button type="submit" disabled>Post drawing</button>
+   <p role="status"></p>
+ </form>
+</main></body>
+</html>

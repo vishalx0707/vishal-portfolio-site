@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <style>@view-transition{navigation:auto}</style>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Alex Morgan, Design Engineer in Your City. Open to work.">
+  <title>Alex Morgan</title>
+  <meta property="og:description" content="Alex Morgan, Design Engineer in Your City. Open to work.">
+  <meta property="og:title" content="Alex Morgan">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="/assets/butterfly-share.png?v=2">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Alex Morgan's butterfly logo on black">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="/assets/butterfly-share.png?v=2">
+  <meta name="twitter:image:alt" content="Alex Morgan's butterfly logo on black">
+  <link rel="icon" href="/assets/butterfly.svg" type="image/svg+xml">
+  <script>
+    try {
+      if (localStorage.getItem("portfolio-theme") === "dark") {
+        document.documentElement.dataset.theme = "dark";
+      }
+    } catch {
+      // Keep the light default when browser storage is blocked.
+    }
+    // No colour transitions while the page loads, so a new page appears in its theme at once.
+    document.documentElement.classList.add("theme-instant");
+    addEventListener("load", () => requestAnimationFrame(() => document.documentElement.classList.remove("theme-instant")));
+  </script>
+  <link rel="preload" href="/assets/fonts/pixelify-sans-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/geist-mono-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=390">
+  <link rel="stylesheet" href="/studio/studio.css?v=379">
+  <link rel="stylesheet" href="/studio/spacing.css?v=385">
+  <link rel="stylesheet" href="/fold/prompt.css">
+  <script type="module" src="/main.js?v=395"></script>
+  <script src="/cover.js?v=388" defer></script>
+</head>
+<body id="top">
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <!--
+      UI icons from Lucide. Brand icons from Simple Icons 13.21.0 (CC0).
+
+      ISC License
+
+      Copyright (c) 2026 Lucide Icons and Contributors
+
+      Permission to use, copy, modify, and/or distribute this software for any
+      purpose with or without fee is hereby granted, provided that the above
+      copyright notice and this permission notice appear in all copies.
+
+      THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+      WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+      MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+      ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+      WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+      ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+      OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+      Feather-derived icons (arrow-up-right, moon, search)
+
+      The MIT License (MIT) (for the icons listed above)
+
+      Copyright (c) 2013-present Cole Bemis
+
+      Permission is hereby granted, free of charge, to any person obtaining a copy
+      of this software and associated documentation files (the "Software"), to deal
+      in the Software without restriction, including without limitation the rights
+      to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+      copies of the Software, and to permit persons to whom the Software is
+      furnished to do so, subject to the following conditions:
+
+      The above copyright notice and this permission notice shall be included in all
+      copies or substantial portions of the Software.
+
+      THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+      IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+      FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+      AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+      LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+      OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+      SOFTWARE.
+    -->
+    <symbol id="search-icon" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></symbol>
+    <symbol id="mail-icon" viewBox="0 0 24 24"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></symbol>
+    <symbol id="file-text-icon" viewBox="0 0 24 24"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></symbol>
+    <symbol id="map-pin-icon" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="moon-icon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></symbol>
+    <symbol id="sun-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></symbol>
+    <symbol id="arrow-up-right-icon" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol>
+    <symbol id="x-icon" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></symbol>
+    <symbol id="github-icon" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol>
+    <symbol id="linkedin-icon" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></symbol>
+    <symbol id="instagram-icon" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></symbol>
+  </svg>
+  <div class="side-glass" aria-hidden="true"></div>
+  <div class="page-frame">
+    <header class="nav">
+      <a class="brand" href="#top"><span class="butterfly" aria-hidden="true"></span>alex</a>
+      <nav class="nav-end" aria-label="Main">
+        <div class="nav-links" id="nav-links">
+          <a href="#about">About</a><a href="#projects">Projects</a><a href="#design">Design</a><a href="#ui">UI</a><a href="#education">Education</a>
+        </div>
+        <button class="search-trigger" type="button" aria-label="Search"><svg class="icon"><use href="#search-icon"/></svg><span>Search</span><kbd>⌘K</kbd></button>
+        <span class="nav-divider" aria-hidden="true"></span>
+        <span class="theme-pill"><button class="icon-button theme-toggle" type="button" aria-label="Dark theme" aria-pressed="false"><svg class="icon"><use href="#moon-icon"/></svg></button></span>
+        <button class="icon-button menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg>
+        </button>
+      </nav>
+    </header>
+    <main>
+      <div class="cover shader-surface arrival" aria-hidden="true">
+        <picture>
+          <source media="(max-width: 899px)" srcset="/assets/cover-fold-phone-v2.webp">
+          <img src="/assets/cover-fold-desk-v2.webp" width="1440" height="480" alt="" fetchpriority="high">
+        </picture>
+        <canvas></canvas>
+      </div>
+      <section class="profile inset arrival" aria-label="Profile">
+        <img class="avatar" src="/assets/github-avatar.png" width="100" height="100" alt="Alex Morgan">
+        <div class="profile-details">
+          <div class="profile-name"><h1>Alex Morgan</h1><span>he/him</span></div>
+          <p class="profile-role">Design Engineer</p>
+          <p class="location"><svg class="icon" aria-hidden="true"><use href="#map-pin-icon"/></svg>Your City</p>
+          <div class="profile-meta">
+            <span class="availability">Open to work</span>
+            <span class="profile-age" data-pending><span>00.000000000</span> yrs</span>
+          </div>
+        </div>
+      </section>
+      <section class="about inset" id="about">
+        <h2 class="sr-demo">About</h2>
+        <p>Hey, I’m Alex.</p>
+        <p>I design and build software, often starting with problems I run into myself.</p>
+        <p>I care about how things look and how they feel to use.</p>
+        <p>My work spans creative tools, interaction design and 3D graphics.</p>
+      </section>
+      <section class="connect inset" id="contact">
+        <h2 class="sr-demo">Contact</h2>
+        <button type="button" class="hire-button" popovertarget="hire-me" aria-haspopup="dialog">Hire me <svg class="icon" aria-hidden="true"><use href="#arrow-up-right-icon"/></svg></button>
+        <div popover id="hire-me" role="dialog" aria-labelledby="hire-title">
+          <h3 id="hire-title">Have a role in mind?</h3>
+          <p>I’m open to design engineering roles and freelance projects.</p>
+          <div class="hire-actions">
+            <a href="mailto:hello@example.com?subject=Intro%20call%20with%20Alex">Request a call <svg class="icon" aria-hidden="true"><use href="#arrow-up-right-icon"/></svg></a>
+            <button type="button" popovertarget="hire-me" popovertargetaction="hide">Not now</button>
+          </div>
+          <div class="hire-email"><a href="mailto:hello@example.com">hello@example.com</a>
+            <button type="button" aria-label="Copy email address" title="Copy email address"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M15 6V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h1"/></svg></button>
+            <span role="status"></span>
+          </div>
+        </div>
+        <div class="connect-grid"></div>
+      </section>
+      <section class="projects" id="projects">
+        <div class="section-heading inset" data-reveal><h2>Projects</h2><a class="all-work" href="/projects/">View all →</a></div>
+        <div class="project-grid" data-grid></div>
+      </section>
+      <section class="design" id="design">
+        <div class="section-heading inset" data-reveal><h2>Design</h2><a class="all-work" href="/designs/">View all →</a></div>
+        <div class="design-grid" id="featured-designs" data-grid></div>
+      </section>
+      <section class="design" id="ui">
+        <div class="section-heading inset" data-reveal><h2>UI</h2><a class="all-work" href="/fold/#designs" aria-label="More UI components in Fold">View all →</a></div>
+        <div class="design-grid" id="featured-ui" data-grid></div>
+      </section>
+      <section class="experience" id="experience">
+        <div class="section-heading inset" data-reveal><h2>Experience</h2></div>
+        <div class="experience-list inset" data-grid>
+          <div class="experience-row"><span class="logo-tile"><span class="butterfly" aria-hidden="true"></span></span><div><h3>Freelance</h3><p>Designer &amp; engineer • Remote</p></div><p class="experience-date">Present</p></div>
+        </div>
+      </section>
+      <section id="education">
+        <div class="section-heading inset" data-reveal><h2>Education</h2></div>
+        <div class="experience-list inset" data-grid>
+          <div class="experience-row"><span class="logo-tile institute"><img src="/assets/griet-logo.png" alt="University" width="40" height="40"></span><div><h3>Example University</h3><p>Design Engineering • Your City</p></div><p class="experience-date">Class of 2026</p></div>
+        </div>
+      </section>
+      <section class="closing-contact inset" aria-labelledby="closing-contact-title">
+        <h2 id="closing-contact-title">Let’s talk about what I could bring to your team.</h2>
+        <p><a class="closing-contact-email" href="mailto:hello@example.com">hello@example.com</a></p>
+      </section>
+    </main>
+    <div id="guestbook" class="inset"></div>
+    <footer class="footer-band">
+      <div class="footer-art shader-surface" data-reveal aria-hidden="true">
+        <picture>
+          <source media="(max-width: 899px)" srcset="/assets/cover-fold-phone-v2.webp">
+          <img src="/assets/cover-fold-desk-v2.webp" width="1440" height="480" alt="" loading="lazy" decoding="async">
+        </picture>
+        <canvas data-phase="4.7"></canvas>
+      </div>
+      <div class="footer-meta"><p>© 2026 Alex Morgan</p><a href="#top">Back to top <span aria-hidden="true">↑</span></a></div>
+    </footer>
+  </div>
+  <dialog class="search-dialog" aria-labelledby="search-label">
+    <form method="dialog" class="dialog-heading"><h2 id="search-label">Search</h2><button type="submit" aria-label="Close">×</button></form>
+    <input type="search" aria-label="Search the portfolio" placeholder="Search the portfolio" autocomplete="off">
+    <div class="search-results"></div>
+  </dialog>
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+
+
+
+</body>
+</html>
+

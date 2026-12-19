@@ -1,0 +1,60 @@
+/* Fallback for the same glass hosts when a WebGL context cannot be allocated. */
+html[data-glass-software] {
+  --lens-base:rgba(255,255,255,.19);
+  --lens-rim:inset 1px 2px 2px #23335024,inset -2px -2px 2px #ffffffeb,
+    inset 4px 4px 9px #51658626,inset -5px -4px 8px #fff7,0 2px 4px #17263e12;
+}
+html.dark[data-glass-software] {
+  --lens-base:rgba(20,25,42,.24);
+  --lens-rim:inset 1px 1px 2px #ffffff70,inset -2px -2px 2px #cce4ff50,
+    inset 4px 4px 9px #0003,inset -5px -4px 8px #d8eaff22,0 2px 6px #0003;
+}
+html[data-glass-software] :is(.sandbox,.dock) [data-glass-host]:not([data-glass-ready],[role=radiogroup],[role=slider],:has(>[data-glass-drop])) {
+  box-shadow:var(--lens-rim);
+  border-color:transparent;
+}
+html[data-glass-software] :is(.sandbox,.dock) [data-glass-host]:not([data-glass-ready],[role=radiogroup],[role=slider],span,:has(>[data-glass-drop])) {
+  background-color:var(--lens-base);
+  backdrop-filter:blur(3px) saturate(1.15);
+}
+html[data-glass-software] [data-glass-host]:has(>[data-glass-drop]):not([data-glass-ready]) {
+  --cap:48px;
+  --lens-fill:var(--lens-base);
+  --lens-edge:var(--lens-rim);
+  background:transparent;
+  position:relative;
+  isolation:isolate;
+  box-shadow:none;
+  border-color:transparent;
+  backdrop-filter:none;
+}
+html[data-glass-software] #collection [data-glass-host]:has(>[data-glass-drop]) {
+  --cap:40px;
+  --lens-fill:#1552ed;
+  --lens-edge:inset 0 1px 2px #ffffff90,inset 0 -2px 3px #b9e3ff66,inset 0 0 6px #b9e3ff99,0 1px 3px #002a821a;
+}
+html[data-glass-software] [data-glass-host]:has(>[data-glass-drop])>[data-glass-fallback]{display:none}
+html[data-glass-software] [data-glass-host]:has(>[data-glass-drop]):not([data-glass-ready])::before,
+html[data-glass-software] [data-glass-host]:not([data-glass-ready])>[data-glass-drop]::before {
+  content:'';position:absolute;inset:0;z-index:-1;border-radius:999px;
+  background:var(--lens-fill);box-shadow:var(--lens-edge);backdrop-filter:blur(2px);
+  transition:right .28s cubic-bezier(.2,.75,.25,1),opacity .18s;
+}
+html[data-glass-software] [data-glass-host][data-state=idle]:has(>[data-glass-drop]):not([data-glass-ready])::before {
+  right:calc(var(--cap) * 1.25);
+}
+html[data-glass-software] [data-glass-drop]{isolation:isolate}
+html[data-glass-software] [data-glass-host]:not([data-state=idle])>[data-glass-drop]::before{opacity:0}
+html[data-glass-software] [data-glass-host]:is(button,[role=combobox]):active{scale:.98}
+
+html[data-glass-software] #accordion [data-glass-host]:not([data-glass-ready]) {
+  background:rgba(249,250,252,.77);backdrop-filter:blur(12px);
+  box-shadow:inset 0 -1px 1px #17263e0b;
+}
+html[data-glass-software] :is(#search,#input) [data-glass-host]:not([data-glass-ready]) {
+  background:rgba(249,250,252,.77);backdrop-filter:blur(10px);
+  box-shadow:inset 0 0 4px #fff,inset 0 1px 4px #7886a13d,0 2px 5px #17263e12;
+}
+html.dark[data-glass-software] :is(#accordion,#input,#search) [data-glass-host]:not([data-glass-ready]) {
+  background:rgba(36,39,48,.75);box-shadow:inset 0 0 2px #ffffff45;
+}

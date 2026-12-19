@@ -1,5 +1,5 @@
 {
-  "name": "portfolio-starter",
+  "name": "vishal-portfolio-site",
   "private": true,
   "dependencies": {
     "aws4fetch": "1.0.20"
@@ -7,5 +7,6 @@
   "scripts": {
     "start": "node local-preview.cjs",
     "test": "node --test test/*.test.cjs"
-  }
+  },
+  "license": "MIT"
 }

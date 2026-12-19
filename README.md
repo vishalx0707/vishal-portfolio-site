@@ -1,4 +1,4 @@
-# Portfolio starter
+# Vishal Portfolio Site
 
 A personal website with a project gallery, interactive design demos, a canvas theme transition, and a drawboard. The sample profile and abstract media are placeholders.
 
@@ -29,8 +29,16 @@ For persistent drawings, create a dedicated private Cloudflare R2 bucket. Config
 
 The optional `worker/` example needs a separate D1 binding called VIEWS and a SITE_ORIGIN variable. It is not connected by default. No production analytics, storage data or import tools are included.
 
-## Before public release
+## License
 
-Choose a license for the original code and check redistribution rights for the bundled components, project descriptions, fonts and logos. Keep the notices in `assets/fonts/`, `fold/licenses/`, `interactive/licenses.txt` and source headers. This review copy does not grant a new license.
+Vishal Kaithoju’s original code is available under the [MIT License](LICENSE). Retain the copyright and permission notice when distributing copies or substantial portions.
 
-Run `npm test`, `npm audit`, and a redacted secret scan on the full Git history. Keep the repository private until those checks and the content review are complete.
+Third-party code, fonts and icons retain their own licenses. Preserve the bundled notices when redistributing these files.
+
+| Files | Notices |
+| --- | --- |
+| Caveat, DM Sans, Geist Mono and Pixelify Sans | [Font licenses](assets/fonts/) |
+| Geist, React, Three.js, Tailwind CSS, Lucide, Glass and the AI SDK UI components | [Fold notices](fold/licenses/) |
+| Interactive demos | [Interactive notices](interactive/licenses.txt) and license comments in the bundles |
+
+Check permissions for any branding, project examples and media you add before publishing. Run `npm test`, `npm audit` and a redacted secret scan of the full Git history before sharing a fork.
